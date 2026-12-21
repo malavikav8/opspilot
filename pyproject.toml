@@ -1,0 +1,9 @@
+[project]
+name = "opspilot"
+version = "0.1.0"
+description = "Retrospective marketplace operations intelligence platform."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
