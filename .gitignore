@@ -7,8 +7,17 @@ __pycache__/
 # Virtual environment
 .venv/
 
-# Environment variables
+# Environment variables and credentials - never commit these.
+# .env.example is the only env file in version control.
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+service-account*.json
+credentials.json
 
 # Data - not redistributed, see data/raw/README.md
 data/raw/*.csv
